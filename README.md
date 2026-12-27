@@ -4,9 +4,9 @@
 
 **v1.35.0 · 首个正式发布版** · [更新记录](CHANGELOG.md) · 不用配代理、不用装证书
 
-![桌面面板](tools/screenshots/panel-top.png)
+![桌面面板](panel-top.png)
 
-![扩展 popup](tools/screenshots/ext-popup.png)
+![扩展 popup](ext-popup.png)
 
 ## 下载与安装
 
